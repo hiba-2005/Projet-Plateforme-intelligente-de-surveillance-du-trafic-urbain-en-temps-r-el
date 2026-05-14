@@ -1,0 +1,38 @@
+[
+  {
+    "route": "Medina",
+    "timestamp": "2026-04-22 22:45:02",
+    "car_count": 47,
+    "bike_count": 2,
+    "bus_count": 4,
+    "truck_count": 40,
+    "vehicle_count": 93,
+    "avg_speed": 25,
+    "traffic_state": "Moyen",
+    "congestion": false
+  },
+  {
+    "route": "Gueliz",
+    "timestamp": "2026-04-22 22:45:02",
+    "car_count": 105,
+    "bike_count": 12,
+    "bus_count": 39,
+    "truck_count": 14,
+    "vehicle_count": 170,
+    "avg_speed": 6,
+    "traffic_state": "Bloqué",
+    "congestion": true
+  },
+  {
+    "route": "Massira",
+    "timestamp": "2026-04-22 22:45:02",
+    "car_count": 100,
+    "bike_count": 24,
+    "bus_count": 8,
+    "truck_count": 5,
+    "vehicle_count": 137,
+    "avg_speed": 12,
+    "traffic_state": "Dense",
+    "congestion": true
+  }
+]
